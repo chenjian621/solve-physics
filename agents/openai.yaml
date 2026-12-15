@@ -1,0 +1,4 @@
+interface:
+  display_name: "初高中物理详解"
+  short_description: "解答初高中物理题，讲清建模依据、分步计算和验算方法，定位错因"
+  default_prompt: "请用 $solve-physics 详解这道题，讲清为什么这样列式，并用另一种依据核对结论。"
